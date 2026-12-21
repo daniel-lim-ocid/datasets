@@ -1,4 +1,4 @@
-location_key,date,new_confirmed,new_deceased,cumulative_confirmed,cumulative_deceased,cumulative_tested,new_persons_vaccinated,cumulative_persons_vaccinated,new_persons_fully_vaccinated,cumulative_persons_fully_vaccinated,new_vaccine_doses_administered,cumulative_vaccine_doses_administered,population,population_male,population_female,population_rural,population_urban,latitude,longitude
+location_key,date,new_confirmed,new_deceased,cum_confirmed,cum_deceased,cum_tested,new_persons_vacc,cum_persons_vacc,new_persons_fully_vacc,cum_persons_fully_vacc,new_vacc_administered,cum_vacc_administered,population,population_male,population_female,population_rural,population_urban,latitude,longitude
 US_HI,2020-01-01,,,,,,,,,,,,1455271,764289,767404,,,21.3075,-157.8575
 US_HI,2020-01-02,,,,,,,,,,,,1455271,764289,767404,,,21.3075,-157.8575
 US_HI,2020-01-03,,,,,,,,,,,,1455271,764289,767404,,,21.3075,-157.8575
