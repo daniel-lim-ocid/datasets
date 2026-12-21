@@ -1,5 +1,4 @@
 country,food-ind,grain-ind,pct-land-ag,pop-density,gdp-pc,pct-ow,co2,cal-pc,animal-p,plant-p,rel-maj,region,landlocked,pop
-Country,Produce at least as much food as import (2019),cereal import independent,agricultural land as percent of land area (2017),pop density per sq km (2017),"GDP per capita, PPP (constant 2017 international $)",percent overweight 2016,Annual CO2 emissions in tonnes per capita (2020),Daily caloric supply (kcal per capita 2017 - OWID based on UN FAO),"Animal Products - Protein supply quantity (g/capita/day) (FAO, 2017)","Vegetal Products - Protein supply quantity (g/capita/day) (FAO, 2017)",Religious Majority,Region,Landlocked?,Population (historical estimates) 2017
 Afghanistan,FALSE,FALSE,58,56,2058,23,0,2051,11,44,Muslim,Asia-Pacific,TRUE,36296111
 Albania,FALSE,FALSE,43,105,12771,58,2,3390,66,53,Muslim,Europe,FALSE,2884169
 Algeria,FALSE,FALSE,17,17,11737,62,4,3341,26,67,Muslim,Middle East-North Africa,FALSE,41389174
