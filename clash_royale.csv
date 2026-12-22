@@ -1,4 +1,4 @@
-Card,Level,Cost,Count,Crown Tower Damage,Damage,Damage per second,Death Damage,Health,Shield,Hit Speed,Level.1,Maximum Spawned,Radius,Range,Spawn DPS,Spawn Damage,Spawn Health,Spawn Speed,Spawner Health,Troop Spawned,Type
+Card,Card Level (Spawn Level),Cost,Count,Crown Tower Damage,Damage,Damage per second,Death Damage,Health,Shield,Hit Speed,Level,Maximum Spawned,Radius,Range,Spawn DPS,Spawn Damage,Spawn Health,Spawn Speed,Spawner Health,Troop Spawned,Type
 Archers,,3.0,2.0,,86.0,71.0,0.0,254.0,0,1.2,9.0,,,5.0,,,,,,,Troops and Defenses
 Baby Dragon,,4.0,1.0,,133.0,83.0,0.0,1064.0,0,1.6,4.0,,,3.5,,,,,,,Troops and Defenses
 Balloon,,5.0,1.0,,798.0,266.0,272.0,1396.0,0,3.0,4.0,,,0.0,,,,,,,Troops and Defenses
